@@ -1,0 +1,22 @@
+{
+  "name": "ฟอร์มชั่งไก่",
+  "short_name": "ฟอร์มชั่งไก่",
+  "description": "บันทึกน้ำหนักไก่แบบหลายวาวล์ พร้อมส่งออก PDF, PNG และ Excel",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f0fdf4",
+  "theme_color": "#065f46",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "6EE3660C-ED2A-4865-9CB3-A8B12AB13C2D.jpeg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    },
+    {
+      "src": "6EE3660C-ED2A-4865-9CB3-A8B12AB13C2D.jpeg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
